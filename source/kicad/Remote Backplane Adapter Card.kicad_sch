@@ -333,7 +333,7 @@
 				(justify right)
 			)
 		)
-		(pin "RX_PASSTHROUGH_ENABLE" input
+		(pin "PORT_RX_PASSTHROUGH_ENABLE" input
 			(at 140.97 57.15 0)
 			(uuid "20c16a65-815f-4a0e-8152-fdd201d68517")
 			(effects
@@ -709,7 +709,7 @@
 				(justify left)
 			)
 		)
-		(pin "RX_PASSTHROUGH_ENABLE" output
+		(pin "PORT_RX_PASSTHROUGH_ENABLE" output
 			(at 154.94 57.15 180)
 			(uuid "66ddb17b-bfb1-4195-8cfa-f0ee8f7fe23c")
 			(effects

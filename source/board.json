@@ -1,7 +1,7 @@
 {
   "name": "Remote backplane adapter",
   "what": "Runs a backplane of plug-in cards away from the open source robot controller, over one cable or USB.",
-  "draft": "Draft. The schematic still needs fixes. Only the shared card section is placed; the ports and power supplies are not. Do not order this board.",
+  "draft": "Draft. The clear schematic faults are fixed, and some points still need a decision. Only the shared card section is placed; the ports and power supplies are not. Do not order this board.",
   "highlights": [
     [
       "2",

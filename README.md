@@ -8,19 +8,19 @@ Runs a backplane of plug-in cards away from the [open source robot controller](h
 
 | | |
 |---|---|
-| Status | **Draft, do not order.** The schematic still needs fixes. Only the shared card section is placed; the ports and power supplies are not |
+| Status | **Draft, do not order.** The clear schematic faults are fixed, and some points still need a decision. Only the shared card section is placed; the ports and power supplies are not |
 | Size | 85 × 100 mm, 4 layers |
-| Parts | 167, $9.03 so far (32 have no price yet) |
+| Parts | 171, $14.45 so far (32 have no price yet) |
 
 ## Files
 
 **[source](source)**: what you edit
-- `kicad/`: the design. Open `Remote Backplane Adapter Card.kicad_pro` in KiCad 10.
+- `kicad/`: the design. Open `Remote Backplane Adapter Card.kicad_pro` in KiCad 10. The board file does not have the schematic fixes yet: run *Update PCB from Schematic* first.
 - `board.json`: the text in the 3D view
 
 **[outputs](outputs)**: what comes out
 - `schematic.pdf`: the schematic
-- `bom.csv`: parts list. 32 parts have no order number yet. 12 have an order number that does not match their value. The list marks them.
+- `bom.csv`: parts list. 32 parts have no order number yet.
 
 Gerbers, assembly files, a 3D model and simulations come once the board is routed.
 

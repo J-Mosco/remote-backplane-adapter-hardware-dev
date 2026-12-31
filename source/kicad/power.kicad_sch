@@ -6801,7 +6801,7 @@
 				)
 			)
 		)
-		(property "Part Number" "JFC1206-2100FS"
+		(property "Part Number" "JFC1206-1500FS"
 			(at 52.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6812,7 +6812,7 @@
 				)
 			)
 		)
-		(property "cost" "0.065"
+		(property "cost" "0.0659"
 			(at 52.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6823,7 +6823,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C136354"
+		(property "LCSC#" "C136351"
 			(at 52.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7016,7 +7016,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-07560KL"
 			(at 62.23 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7027,7 +7027,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.001"
 			(at 62.23 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7038,7 +7038,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C137958"
 			(at 62.23 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7513,7 +7513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 173.99 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -7524,7 +7524,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 173.99 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -7535,7 +7535,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 173.99 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -7546,7 +7546,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 173.99 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -7785,7 +7785,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 107.95 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7796,7 +7796,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 107.95 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7807,7 +7807,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 107.95 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7818,7 +7818,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 107.95 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8081,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 262.89 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9383,7 +9383,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9394,7 +9394,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9405,7 +9405,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9416,7 +9416,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10247,7 +10247,7 @@
 				)
 			)
 		)
-		(property "Value" "INA180A2"
+		(property "Value" "INA281A2"
 			(at 140.97 50.7298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10268,7 +10268,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina180.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina281.pdf"
 			(at 133.35 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10279,7 +10279,7 @@
 				)
 			)
 		)
-		(property "Description" "Current Sense Amplifier, 1 Circuit, Rail-to-Rail, 26V, Gain 50 V/V, SOT-23-5"
+		(property "Description" "-4V to 110V current sense amplifier, gain 50V/V, SOT-23-5"
 			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10290,7 +10290,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C192764"
+		(property "LCSC#" "C2908677"
 			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10301,11 +10301,29 @@
 				)
 			)
 		)
-		(property "cost" "0.1874"
+		(property "cost" "2.4548"
 			(at 129.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 129.54 54.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA281A2QDBVRQ1"
+			(at 129.54 54.61 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11951,7 +11969,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 36.068 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12017,7 +12035,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12028,7 +12046,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12039,7 +12057,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12653,7 +12671,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 173.99 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12664,7 +12682,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 173.99 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12675,7 +12693,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 173.99 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12686,7 +12704,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 173.99 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -14209,7 +14227,7 @@
 				)
 			)
 		)
-		(property "Value" "INA180A2"
+		(property "Value" "INA281A2"
 			(at 182.88 88.8298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14230,7 +14248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina180.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina281.pdf"
 			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14241,7 +14259,7 @@
 				)
 			)
 		)
-		(property "Description" "Current Sense Amplifier, 1 Circuit, Rail-to-Rail, 26V, Gain 50 V/V, SOT-23-5"
+		(property "Description" "-4V to 110V current sense amplifier, gain 50V/V, SOT-23-5"
 			(at 171.45 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -14252,7 +14270,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C192764"
+		(property "LCSC#" "C2908677"
 			(at 171.45 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -14263,11 +14281,29 @@
 				)
 			)
 		)
-		(property "cost" "0.1874"
+		(property "cost" "2.4548"
 			(at 171.45 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 171.45 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA281A2QDBVRQ1"
+			(at 171.45 92.71 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15132,7 +15168,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 173.99 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -15143,7 +15179,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 173.99 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -15154,7 +15190,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 173.99 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -15165,7 +15201,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 173.99 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -16989,7 +17025,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-07100KL"
 			(at 190.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -17000,7 +17036,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0015"
 			(at 190.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -17011,7 +17047,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C60491"
 			(at 190.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -17723,7 +17759,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 36.068 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17789,7 +17825,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -17800,7 +17836,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -17811,7 +17847,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -17995,7 +18031,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 36.068 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18061,7 +18097,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18072,7 +18108,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18083,7 +18119,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -19143,7 +19179,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 173.99 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -19154,7 +19190,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 173.99 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -19165,7 +19201,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 173.99 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -19176,7 +19212,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 173.99 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -19225,7 +19261,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 234.95 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20610,7 +20646,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-07100KL"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20621,7 +20657,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0015"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20632,7 +20668,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C60491"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20818,7 +20854,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 114.3 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20884,7 +20920,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -20895,7 +20931,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -20906,7 +20942,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21282,7 +21318,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TA-I Tech"
 			(at 88.9 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21293,7 +21329,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RLM10FTSMR010"
 			(at 88.9 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21304,7 +21340,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0365"
 			(at 88.9 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21315,7 +21351,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C163089"
 			(at 88.9 66.04 0)
 			(hide yes)
 			(show_name no)

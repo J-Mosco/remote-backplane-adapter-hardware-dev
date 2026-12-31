@@ -6522,7 +6522,7 @@
 		)
 		(uuid "856b3c07-0927-41f8-846a-5b99e7972686")
 	)
-	(hierarchical_label "RX_PASSTHROUGH_ENABLE"
+	(hierarchical_label "PORT_RX_PASSTHROUGH_ENABLE"
 		(shape output)
 		(at 119.38 102.87 180)
 		(effects
@@ -16377,7 +16377,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C50254"
+		(property "LCSC#" "C57895"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16388,7 +16388,7 @@
 				)
 			)
 		)
-		(property "cost" "0.03"
+		(property "cost" "0.02"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16421,7 +16421,7 @@
 				)
 			)
 		)
-		(property "Part number" "CL31B225KBHNNNE"
+		(property "Part number" "CL10A225KA8NNNC"
 			(at 26.67 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16528,5 +16528,121 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 166.37 46.99) (xy 168.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00db86cb-e387-4357-b502-717949562e9f")
+	)
+	(junction
+		(at 168.91 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ba89841-a58a-49a4-9ea7-27cbb7b7f4b5")
+	)
+	(wire
+		(pts
+			(xy 189.23 52.07) (xy 196.85 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec77127-034e-4b18-87f7-bb5dd3d1e409")
+	)
+	(label "MODULE_RX_TO_PORT_TX_ENABLE"
+		(at 196.85 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90c91d2d-b60f-48a4-8f47-eb7e99750c72")
+	)
+	(wire
+		(pts
+			(xy 189.23 54.61) (xy 196.85 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b895e401-61bb-4d04-8b6b-7622d4995dff")
+	)
+	(label "BACKPLANE_TO_PORT_TX_ENABLE"
+		(at 196.85 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d08f4f48-cef9-4d50-a71c-359565a11706")
+	)
+	(wire
+		(pts
+			(xy 189.23 77.47) (xy 196.85 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47b1c733-75df-4ec7-ac81-ee0683b82d6a")
+	)
+	(label "MODULE_RX"
+		(at 196.85 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff61e2b2-c693-43d7-a9cb-b3256abf9c2f")
+	)
+	(wire
+		(pts
+			(xy 153.67 85.09) (xy 146.05 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "530675ee-2b61-4d50-917f-103a8da113a7")
+	)
+	(label "PORT_TO_MODULE_TX_ENABLE"
+		(at 146.05 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "efad06d2-bf8c-4126-9ecd-7b687ae04e94")
+	)
+	(wire
+		(pts
+			(xy 153.67 87.63) (xy 146.05 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9843325-90aa-4b8c-b80b-33630c72e508")
+	)
+	(label "PORT_TO_CONTROLLER_TX_ENABLE"
+		(at 146.05 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "78bcd079-1fd2-412d-bc51-7945a499fbd2")
 	)
 )
