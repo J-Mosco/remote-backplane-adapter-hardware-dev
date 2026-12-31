@@ -1,0 +1,100 @@
+{
+  "name": "Remote backplane adapter",
+  "what": "Runs a backplane of plug-in cards away from the open source robot controller, over one cable or USB.",
+  "draft": "Draft. The schematic still needs fixes. Only the shared card section is placed; the ports and power supplies are not. Do not order this board.",
+  "highlights": [
+    [
+      "2",
+      "",
+      "RJ45 ports"
+    ],
+    [
+      "1",
+      "",
+      "USB-C port"
+    ]
+  ],
+  "specs": {
+    "Size": "85 × 100 mm",
+    "Layers": "4",
+    "Links": "RS-422, USB",
+    "Supply": "24 V",
+    "Makes": "5 V and 3.3 V for the cards",
+    "MCU": "STM32F411"
+  },
+  "guide": [
+    {
+      "title": "Card connector",
+      "text": "Plugs into the first slot of the backplane. Commands go out to the cards here, and their replies come back.",
+      "sheets": [
+        "FPGA Connector"
+      ],
+      "main": [
+        "J1"
+      ]
+    },
+    {
+      "title": "Microcontroller",
+      "text": "Passes messages between the cable, USB and the cards, and watches every supply.",
+      "sheets": [
+        "MCU"
+      ],
+      "main": [
+        "U1"
+      ]
+    },
+    {
+      "title": "Cable ports",
+      "text": "Two RJ45 ports. One goes to the device before this one, the other to the next, so several can share one chain.",
+      "sheets": [
+        "Adapter"
+      ],
+      "main": [
+        "J3",
+        "U9",
+        "U11"
+      ],
+      "parts": [
+        "J3",
+        "U9",
+        "U11",
+        "U12",
+        "U13",
+        "U22"
+      ]
+    },
+    {
+      "title": "USB",
+      "text": "Connects the card to a computer. It can run the microcontroller, but it does not power the cards.",
+      "sheets": [
+        "Adapter"
+      ],
+      "main": [
+        "J4",
+        "U25"
+      ],
+      "parts": [
+        "J4",
+        "U25",
+        "R219",
+        "R220"
+      ]
+    },
+    {
+      "title": "Power",
+      "text": "Takes in 24 V and makes 5 V and 3.3 V for the cards. A separate converter runs this card itself.",
+      "sheets": [
+        "Power"
+      ],
+      "main": [
+        "J6",
+        "U15",
+        "U16",
+        "U19"
+      ]
+    }
+  ],
+  "prices_checked": "2026-12-30",
+  "repo": "https://github.com/J-Mosco/remote-backplane-adapter-hardware-dev",
+  "view": "https://j-mosco.github.io/remote-backplane-adapter-hardware-dev/"
+}
