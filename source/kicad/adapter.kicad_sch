@@ -3741,7 +3741,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3850,7 +3850,7 @@
 							)
 						)
 					)
-					(number "13"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4250,7 +4250,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4359,7 +4359,7 @@
 							)
 						)
 					)
-					(number "13"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8460,47 +8460,47 @@
 				)
 			)
 		)
-		(pin "5"
-			(uuid "b94a2217-ba3c-4b51-b872-184edfe26b0d")
-		)
-		(pin "10"
-			(uuid "60166c49-c8b0-4c82-88d4-87eed17bd0c9")
-		)
-		(pin "12"
-			(uuid "e615aa26-56d5-40ca-b14e-701a9a52c1bb")
-		)
-		(pin "4"
-			(uuid "89489b4a-ff67-4d39-b54e-40a97a46bd46")
-		)
-		(pin "3"
-			(uuid "a584e292-9111-46c8-9644-07efc542b48f")
-		)
-		(pin "11"
-			(uuid "66ff58ea-4951-4426-8095-b797da3304f5")
-		)
-		(pin "6"
-			(uuid "a466cd7f-a0e3-4ea0-bfdf-dd1a4ec296d4")
-		)
-		(pin "13"
-			(uuid "43d6d376-a1be-4d6b-ac4b-1ce1647d43af")
-		)
-		(pin "14"
-			(uuid "4fc24a2e-7273-4058-bfab-fe0959cc4154")
-		)
-		(pin "9"
-			(uuid "52807927-e452-4236-a3a9-6d98031f6ae4")
+		(pin "1"
+			(uuid "64e19df0-9b35-4f56-be62-8477bbcdee16")
 		)
 		(pin "2"
-			(uuid "138112e4-81f7-4173-9124-ba59d1efccb5")
+			(uuid "adfad987-79c1-41c9-ab7d-0ff5123f5081")
+		)
+		(pin "3"
+			(uuid "a6649448-57a6-46ab-9c94-e91d6f72b28e")
+		)
+		(pin "4"
+			(uuid "fee35490-6630-448a-87d9-0f8b34210a04")
+		)
+		(pin "5"
+			(uuid "8f024a21-aa68-423d-8ac8-92ce3c69e505")
+		)
+		(pin "6"
+			(uuid "5204b0b9-ee47-42e8-bee8-7042c5d87570")
 		)
 		(pin "7"
-			(uuid "0005ef48-952a-4c3a-b641-00ca8e25a46f")
+			(uuid "e9e4f2c5-9d3a-43ce-85ab-261defe821b4")
+		)
+		(pin "8"
+			(uuid "1741d3a1-ee8b-48b5-96e4-de4b28c8cdb0")
+		)
+		(pin "9"
+			(uuid "595a64df-ff59-4913-a5fb-a5d542948c19")
+		)
+		(pin "10"
+			(uuid "658d86bf-3c7f-4511-8739-7b6d0d819aab")
+		)
+		(pin "11"
+			(uuid "7457ef4f-3fe0-4232-af6b-fba5e8454a88")
+		)
+		(pin "12"
+			(uuid "982c1063-dda0-46d2-bea2-8729e4daef41")
 		)
 		(pin "13"
-			(uuid "712c6ee9-a941-450a-97e9-118ca37e6eb7")
+			(uuid "4f96746d-e806-4c69-ba2f-4917657e7889")
 		)
-		(pin "7"
-			(uuid "93821c69-1d26-4f54-a466-422721334892")
+		(pin "14"
+			(uuid "b7a6a2bd-88f2-462c-8db8-6e0df825262d")
 		)
 		(instances
 			(project "Remote Backplane Adapter Card"

@@ -2936,6 +2936,934 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "board_parts:LMR51625"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "U"
+					(at -7.62 6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "LMR51625"
+					(at 0 6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+					(at 1.27 -8.89 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
+					(at -7.62 8.89 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "switching buck converter power-supply voltage regulator emi spread spectrum"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SOT?23*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "LMR51625_0_1"
+					(rectangle
+						(start -7.62 5.08)
+						(end 7.62 -5.08)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(symbol "LMR51625_1_1"
+					(pin power_in line
+						(at 0 -7.62 90)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_out line
+						(at 10.16 0 180)
+						(length 2.54)
+						(name "SW"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -10.16 2.54 0)
+						(length 2.54)
+						(name "VIN"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at 10.16 -2.54 180)
+						(length 2.54)
+						(name "FB"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -10.16 -2.54 0)
+						(length 2.54)
+						(name "EN"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 10.16 2.54 180)
+						(length 2.54)
+						(name "CB"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "board_parts:TVS_FlatClamp_WSON6"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TVS_FlatClamp_WSON6"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Flat-clamp surge protection, TVS2700 or TVS3300, WSON-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*WSON*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "board_parts:IPD90P04P4L-04"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IPD90P04P4L-04"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-channel MOSFET, -40V, 4.3mOhm, TO-252"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMOS P-MOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IPD90P04P4L-04_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 26.67 181.61)
@@ -3072,12 +4000,6 @@
 		(uuid "14d0d3ae-04ca-4e3c-869b-bff0bd4dfb9a")
 	)
 	(junction
-		(at 72.39 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c441b7e-e108-48c2-a341-2aae5b009597")
-	)
-	(junction
 		(at 63.5 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3100,12 +4022,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2071ca8f-8398-4741-8123-274f195bfc07")
-	)
-	(junction
-		(at 86.36 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2375e642-7168-47d5-9c86-95828d78f819")
 	)
 	(junction
 		(at 88.9 80.01)
@@ -3246,12 +4162,6 @@
 		(uuid "72381da8-9812-4092-b359-4281871af2fc")
 	)
 	(junction
-		(at 72.39 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7255c261-ee1e-4390-bf69-9032ec6f8ebd")
-	)
-	(junction
 		(at 106.68 220.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3340,12 +4250,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d024015-c7fc-4c30-a4ba-c5fe240bbbf2")
-	)
-	(junction
-		(at 99.06 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dbc4b55-a59e-4c81-a859-df3b086a93b9")
 	)
 	(junction
 		(at 190.5 50.8)
@@ -3502,12 +4406,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0a7d765-24ec-45ac-949e-1ea6d3f938de")
-	)
-	(junction
-		(at 99.06 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f28c55cc-a73e-46fb-b44c-f9c5619af57b")
 	)
 	(junction
 		(at 119.38 284.48)
@@ -4209,16 +5107,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 101.6) (xy 59.69 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "426905a1-3caa-4f69-91dd-b72f4b1933c7")
-	)
-	(wire
-		(pts
 			(xy 132.08 218.44) (xy 132.08 215.9)
 		)
 		(stroke
@@ -4386,16 +5274,6 @@
 			(type default)
 		)
 		(uuid "52ab528e-e9e1-4f7f-aece-d23392fef241")
-	)
-	(wire
-		(pts
-			(xy 72.39 87.63) (xy 86.36 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53f9a627-2f50-4ae3-a7e7-6354947fbadc")
 	)
 	(wire
 		(pts
@@ -4636,26 +5514,6 @@
 			(type default)
 		)
 		(uuid "6939c616-1bc2-4ddb-9492-bccc2ea6067a")
-	)
-	(wire
-		(pts
-			(xy 54.61 196.85) (xy 54.61 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b89da20-467c-42c0-9218-cf99726907e0")
-	)
-	(wire
-		(pts
-			(xy 86.36 87.63) (xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cbbe486-c980-493c-84e6-4a4fe0624ddc")
 	)
 	(wire
 		(pts
@@ -5269,16 +6127,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 102.87) (xy 86.36 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7792b33-453e-4a6d-8dfc-a98e735f1224")
-	)
-	(wire
-		(pts
 			(xy 39.37 285.75) (xy 50.8 285.75)
 		)
 		(stroke
@@ -5296,16 +6144,6 @@
 			(type default)
 		)
 		(uuid "a948f21a-09a8-49ef-9081-b89e033389ad")
-	)
-	(wire
-		(pts
-			(xy 59.69 102.87) (xy 72.39 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af407826-3c5f-479e-b8cc-564279bf0ca3")
 	)
 	(wire
 		(pts
@@ -5359,16 +6197,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 101.6) (xy 59.69 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b708fcbf-94a4-4377-bd57-6ab6492017ad")
-	)
-	(wire
-		(pts
 			(xy 39.37 205.74) (xy 50.8 205.74)
 		)
 		(stroke
@@ -5409,16 +6237,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 87.63) (xy 72.39 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b978f31d-7c68-44f0-a240-2e71bfc05270")
-	)
-	(wire
-		(pts
 			(xy 101.6 269.24) (xy 106.68 269.24)
 		)
 		(stroke
@@ -5446,16 +6264,6 @@
 			(type default)
 		)
 		(uuid "bc8776ea-558c-41ca-9c04-c5c92747b9bc")
-	)
-	(wire
-		(pts
-			(xy 59.69 88.9) (xy 59.69 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd0b3fea-9aa7-4a93-91aa-e40b1f791d90")
 	)
 	(wire
 		(pts
@@ -5616,16 +6424,6 @@
 			(type default)
 		)
 		(uuid "cd8485be-c072-434b-b3a5-3107b6178542")
-	)
-	(wire
-		(pts
-			(xy 99.06 88.9) (xy 99.06 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf5a3706-d55f-422b-9144-fbb376d00b21")
 	)
 	(wire
 		(pts
@@ -5809,16 +6607,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 260.35) (xy 54.61 278.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1895d97-0223-4512-b29a-4b9636e6421c")
-	)
-	(wire
-		(pts
 			(xy 234.95 143.51) (xy 245.11 143.51)
 		)
 		(stroke
@@ -5836,16 +6624,6 @@
 			(type default)
 		)
 		(uuid "e24527a1-ef5f-43b4-95fb-e2bebe26b79a")
-	)
-	(wire
-		(pts
-			(xy 99.06 99.06) (xy 99.06 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e37d6138-c44e-422e-a97c-18c6e801b169")
 	)
 	(wire
 		(pts
@@ -5906,16 +6684,6 @@
 			(type default)
 		)
 		(uuid "e85048da-db5a-49ba-a738-7fa3a88b2980")
-	)
-	(wire
-		(pts
-			(xy 55.88 88.9) (xy 59.69 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb20641a-668a-4599-83e0-6031b570dd66")
 	)
 	(wire
 		(pts
@@ -6850,84 +7618,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 88.9 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0cc8f784-e1e8-4bc2-9b22-cecfc738a1bc")
-		(property "Reference" "#PWR049"
-			(at 88.9 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V_PORTS"
-			(at 88.9 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 88.9 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c20aea7-b243-4cef-8475-4b58887b8dde")
-		)
-		(instances
-			(project "Remote Backplane Adapter Card"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
-					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 62.23 146.05 0)
 		(mirror x)
@@ -6937,7 +7627,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "0e3552ad-0af0-4da9-b29c-f59d0460d98f")
 		(property "Reference" "R29"
 			(at 59.69 144.7799 0)
@@ -8159,7 +8849,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "53.6k"
 			(at 116.84 218.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8915,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0753K6L"
 			(at 119.38 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -8236,7 +8926,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0041"
 			(at 119.38 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -8247,7 +8937,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C273330"
 			(at 119.38 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -8677,143 +9367,6 @@
 			(project "Remote Backplane Adapter Card"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
 					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SS34")
-		(at 99.06 95.25 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2997c462-d311-475c-b78e-5e1c4f0a194b")
-		(property "Reference" "D12"
-			(at 101.6 93.6624 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SS34"
-			(at 101.6 96.2024 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 94.615 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Generic Allowed?" "yes"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "SS34"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "cost" "0.0029"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C8678"
-			(at 99.06 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1152f3f7-36d8-4370-9732-38cd2d44437b")
-		)
-		(pin "1"
-			(uuid "5c412d52-8420-40d0-b228-537c37070bba")
-		)
-		(instances
-			(project "Remote Backplane Adapter Card"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
-					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -11077,7 +11630,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 78.74 273.05 0)
 		(unit 1)
 		(body_style 1)
@@ -11098,7 +11651,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 78.74 265.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11120,7 +11673,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 71.12 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -11131,7 +11684,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 78.74 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -11142,7 +11695,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 78.74 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -11175,7 +11728,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 78.74 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -11186,7 +11739,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 78.74 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -11196,24 +11749,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "51c42496-c247-421a-8e86-34bd28375b0d")
-		)
-		(pin "4"
-			(uuid "df81555b-744a-46db-bd0b-d0c537eec4f4")
 		)
 		(pin "1"
-			(uuid "1a1428e8-e7e9-4a26-aa0d-ecdc7dc9de49")
+			(uuid "fca85c53-98e6-4459-9e71-dc525af7778c")
 		)
-		(pin "6"
-			(uuid "b56ce9ee-880c-41ea-aef3-742053d3abd0")
+		(pin "2"
+			(uuid "331aa1f7-e402-45f9-b7cb-dc0e169b027b")
 		)
 		(pin "3"
-			(uuid "a25921bd-01e5-4b26-b784-0edd4e416af6")
+			(uuid "0ebf3be9-8790-4c71-9984-a7f444029c66")
+		)
+		(pin "4"
+			(uuid "dc844f58-37ae-458d-8899-4fb5ac7e1e4e")
 		)
 		(pin "5"
-			(uuid "a595f5d0-3658-4e59-bc83-6d052da633bc")
+			(uuid "e87c03e2-78ba-4cd9-ba5a-9cebbd8b0988")
+		)
+		(pin "6"
+			(uuid "ee5d68d5-9778-4a33-b5b7-48c816feabe2")
 		)
 		(instances
 			(project "Remote Backplane Adapter Card"
@@ -11247,7 +11800,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "31.6k"
 			(at 116.84 281.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11313,7 +11866,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0731K6L"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11324,7 +11877,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0012"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11335,7 +11888,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C276265"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11570,143 +12123,6 @@
 			(project "Remote Backplane Adapter Card"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
 					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SS34")
-		(at 88.9 95.25 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "503e93ac-c913-4f3f-b54f-e7e328169576")
-		(property "Reference" "D11"
-			(at 91.44 93.6624 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SS34"
-			(at 91.44 96.2024 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 84.455 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Generic Allowed?" "yes"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "SS34"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "cost" "0.0029"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C8678"
-			(at 88.9 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "733528fe-1ce4-4553-9901-79c556acf027")
-		)
-		(pin "1"
-			(uuid "5e83f45c-6b93-4712-bb90-dd3a99fb9943")
-		)
-		(instances
-			(project "Remote Backplane Adapter Card"
-				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
-					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -12318,8 +12734,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TVS2700DRV")
-		(at 72.39 95.25 0)
+		(lib_id "board_parts:TVS_FlatClamp_WSON6")
+		(at 88.9 95.25 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12329,7 +12745,7 @@
 		(dnp no)
 		(uuid "5970e84c-2e34-4da7-8513-b64cc1d35066")
 		(property "Reference" "D56"
-			(at 74.93 93.98 0)
+			(at 91.44 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12340,7 +12756,7 @@
 			)
 		)
 		(property "Value" "TVS2700"
-			(at 74.93 96.52 0)
+			(at 91.44 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12427,26 +12843,26 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "45ecce6d-21ff-4287-80a1-78ae0537da8a")
-		)
-		(pin "2"
-			(uuid "4db044bc-b5f7-4ad8-b0ba-a415dcac9db4")
-		)
-		(pin "3"
-			(uuid "cf7a6a2b-1275-4807-b57a-d5877d1436ec")
-		)
 		(pin "4"
-			(uuid "04265ae0-3dd1-4bac-84ec-7cca5af01cc2")
+			(uuid "572c25cb-314b-450e-a170-2b0b1e40ac48")
 		)
 		(pin "5"
-			(uuid "f45fd1cd-8ff8-455f-b0f9-6540ac70c40f")
+			(uuid "b2118326-c21c-4899-ae8c-ef04548a25dc")
 		)
 		(pin "6"
-			(uuid "cfa2ebd5-6011-4b51-a609-e1aeff117acd")
+			(uuid "6f7f85f5-eeca-4bb7-9ba7-92f1273ed907")
+		)
+		(pin "1"
+			(uuid "66fd0936-acca-40c3-8f89-ce98d25ca9b6")
+		)
+		(pin "2"
+			(uuid "a6235380-af1a-4a90-bf96-f94d84d27f19")
+		)
+		(pin "3"
+			(uuid "8ed328fc-cf78-402a-bd7f-819b39f171c9")
 		)
 		(pin "7"
-			(uuid "bc09f910-0ad9-4fe5-8e47-4e6a8f3841b7")
+			(uuid "b779cffb-330d-46f6-8b24-fc5f9a58486b")
 		)
 		(instances
 			(project "Remote Backplane Adapter Card"
@@ -12731,7 +13147,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 78.74 209.55 0)
 		(unit 1)
 		(body_style 1)
@@ -12752,7 +13168,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 78.74 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12774,7 +13190,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 71.12 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -12785,7 +13201,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 78.74 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12796,7 +13212,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 78.74 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12829,7 +13245,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 78.74 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12840,7 +13256,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 78.74 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12850,24 +13266,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "d62f3812-ff0e-44f1-b088-b272104daa6b")
-		)
-		(pin "4"
-			(uuid "8a292f98-5bcd-4686-ac08-4971e05f61d6")
 		)
 		(pin "1"
-			(uuid "5545b93f-4204-403c-aa8b-84464c710204")
+			(uuid "8e81be46-0285-40cb-9ae2-450527c28752")
 		)
-		(pin "6"
-			(uuid "26110d4f-b831-4eca-8097-54decac738cc")
+		(pin "2"
+			(uuid "4d3d8c6d-6a2d-4b54-aaad-e79636daa42d")
 		)
 		(pin "3"
-			(uuid "5ce5bb2c-438f-4537-876b-aaefac3f3425")
+			(uuid "d9044969-c108-4721-8985-a7bdc0625a6b")
+		)
+		(pin "4"
+			(uuid "227f1b8b-be71-41e0-b38f-c1557147599a")
 		)
 		(pin "5"
-			(uuid "10a40441-645d-410d-a8e0-e8a195328de0")
+			(uuid "3b8e11cf-cab1-49a7-9640-ba4146f27d34")
+		)
+		(pin "6"
+			(uuid "b289cced-8dd3-47e7-8005-f604b78db466")
 		)
 		(instances
 			(project "Remote Backplane Adapter Card"
@@ -13114,7 +13530,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 110.49 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13124,7 +13540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 110.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13157,7 +13573,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 110.49 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -13179,7 +13595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 110.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13190,7 +13606,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 110.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13201,7 +13617,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 110.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13464,7 +13880,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "13.3k"
+		(property "Value" "10.2k"
 			(at 116.84 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13530,7 +13946,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 119.38 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13541,7 +13957,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0018"
 			(at 119.38 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13552,7 +13968,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C138069"
 			(at 119.38 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13601,7 +14017,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "13.3k"
+		(property "Value" "10.2k"
 			(at 116.84 226.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13667,7 +14083,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 119.38 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -13678,7 +14094,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0018"
 			(at 119.38 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -13689,7 +14105,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C138069"
 			(at 119.38 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -14977,7 +15393,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "53.6k"
 			(at 116.84 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15043,7 +15459,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0753K6L"
 			(at 119.38 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -15054,7 +15470,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0041"
 			(at 119.38 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -15065,7 +15481,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C273330"
 			(at 119.38 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -15365,7 +15781,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 78.74 146.05 0)
 		(unit 1)
 		(body_style 1)
@@ -15386,7 +15802,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 78.74 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15408,7 +15824,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -15419,7 +15835,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 78.74 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15430,7 +15846,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 78.74 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15463,7 +15879,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 78.74 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15474,7 +15890,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 78.74 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15484,24 +15900,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "510aeb39-7595-4004-bd45-766ec950ab20")
-		)
-		(pin "4"
-			(uuid "5e184221-b070-44d7-9f71-5c044f94d5c9")
 		)
 		(pin "1"
-			(uuid "7391f791-4a70-4ab0-88c0-b2bb2557e8fd")
+			(uuid "deca32aa-0c2d-423e-b3fa-41b0995bc88c")
 		)
-		(pin "6"
-			(uuid "94decf75-caf8-40ea-8cb0-e394dd4a633d")
+		(pin "2"
+			(uuid "fc84dd51-35ce-4eba-b249-23679d61035a")
 		)
 		(pin "3"
-			(uuid "380d383f-3151-41cd-bd8c-6158a55f1d70")
+			(uuid "5ff13836-4531-4ba1-b433-1f43d78278f2")
+		)
+		(pin "4"
+			(uuid "1c855904-8a1f-4d08-b365-a9be3057edea")
 		)
 		(pin "5"
-			(uuid "843c9d3b-b59c-4e6e-8894-9940945e40dd")
+			(uuid "d98c9c50-69f9-473b-8e9e-e5b0350e5fa5")
+		)
+		(pin "6"
+			(uuid "4d0d1727-e170-451d-9e8c-72a8e55d8f1a")
 		)
 		(instances
 			(project "Remote Backplane Adapter Card"
@@ -15950,7 +16366,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9c1c0931-39fe-44b5-86a7-c0441f660db4")
 		(property "Reference" "C55"
 			(at 103.505 152.781 0)
@@ -19339,7 +19755,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22.1k"
+		(property "Value" "10.2k"
 			(at 116.84 289.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19405,7 +19821,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0722K1L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 119.38 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -19416,7 +19832,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0008"
+		(property "cost" "0.0018"
 			(at 119.38 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -19427,7 +19843,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C163478"
+		(property "LCSC#" "C138069"
 			(at 119.38 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -19769,7 +20185,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 110.49 266.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19779,7 +20195,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 110.49 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -19812,7 +20228,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 110.49 269.24 90)
 			(hide yes)
 			(show_name no)
@@ -19834,7 +20250,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 110.49 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -19845,7 +20261,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 110.49 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -19856,7 +20272,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 110.49 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -19970,7 +20386,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ded7eebd-3fe6-4007-b807-9ab8a97c7839")
 		(property "Reference" "C37"
 			(at 103.505 216.281 0)
@@ -20444,7 +20860,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 110.49 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20454,7 +20870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -20487,7 +20903,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 110.49 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -20509,7 +20925,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -20520,7 +20936,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -20531,7 +20947,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -20704,7 +21120,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "ec64d61a-fd3c-41d2-bc40-31a647e4f539")
 		(property "Reference" "R30"
 			(at 59.69 153.6699 0)
@@ -21114,7 +21530,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f646882d-9edc-4a18-a641-05f84a0f206b")
 		(property "Reference" "C38"
 			(at 103.505 279.781 0)
@@ -21372,6 +21788,961 @@
 			(project "Remote Backplane Adapter Card"
 				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
 					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 204.47) (xy 54.61 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b965248d-6435-45bb-a1e2-566fa4ff00af")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 54.61 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee396a49-a9f9-450c-aab8-3173a6541187")
+		(property "Reference" "R227"
+			(at 52.07 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 54.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "56b7127c-885e-498a-82ad-09fdc11e51bd")
+		)
+		(pin "1"
+			(uuid "41e31af9-1ccc-47dc-8a7e-9ae0e69aff6a")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "R227")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 267.97) (xy 54.61 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccc07f80-bed6-4916-81f5-633b1fa463f7")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 54.61 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac521c0e-57a3-4a55-bb52-51df31bc184c")
+		(property "Reference" "R228"
+			(at 52.07 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 54.61 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bf4b94fb-a5e5-4ffc-92af-e0f8f0bc91d2")
+		)
+		(pin "1"
+			(uuid "a72fc9e3-3699-4449-b447-3ff8dadebb95")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "R228")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55.88 88.9) (xy 57.15 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67eb8fac-201c-4002-ad7f-e51e8eadad54")
+	)
+	(wire
+		(pts
+			(xy 53.34 101.6) (xy 53.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a3eb96-21dd-48e4-be75-ff13e39ef870")
+	)
+	(wire
+		(pts
+			(xy 53.34 104.14) (xy 62.23 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c4a37b-7c96-406d-99ba-35eda093107f")
+	)
+	(wire
+		(pts
+			(xy 62.23 104.14) (xy 86.36 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a62c98-7788-48f6-bf51-b265cacf4608")
+	)
+	(junction
+		(at 62.23 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f74c885-e62d-4f5a-84fc-55173de7cf54")
+	)
+	(junction
+		(at 86.36 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a75547e-40d8-4f19-b64f-7bda93ae2989")
+	)
+	(symbol
+		(lib_id "board_parts:IPD90P04P4L-04")
+		(at 62.23 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4724733b-f606-42cc-89c0-a510100024f0")
+		(property "Reference" "Q1"
+			(at 62.23 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IPD90P04P4L-04"
+			(at 62.23 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-channel MOSFET, -40V, 4.3mOhm"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C3289172"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "IPD90P04P4L04ATMA2"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "1.5379"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e0413ad-6108-4224-8488-924912c60fe6")
+		)
+		(pin "2"
+			(uuid "0c324201-abfe-4f96-9248-f5e40d3ec1ae")
+		)
+		(pin "3"
+			(uuid "bc5257d8-fed6-4877-9f8b-098cc6a6d800")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 72.39 92.71 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65c1649d-4761-4ef1-b82d-0de4c2ef612b")
+		(property "Reference" "D57"
+			(at 74.93 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52C12"
+			(at 74.93 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "12V zener diode, 500mW"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C173429"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "BZT52C12"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0163"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6e5a285-8d6f-46e7-9416-7073ecb98070")
+		)
+		(pin "2"
+			(uuid "01a2b5c1-153d-4378-8457-6fda4d8b8671")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "D57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 67.31 88.9) (xy 72.39 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3115fb74-d295-45a3-af19-26ff431338d3")
+	)
+	(junction
+		(at 72.39 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "500d88d9-1e81-4524-a1ef-cb99f1cba244")
+	)
+	(wire
+		(pts
+			(xy 62.23 96.52) (xy 72.39 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf644557-00f4-47ff-b713-cf1bc9a4a82a")
+	)
+	(junction
+		(at 62.23 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a8662a4-16e9-4815-9b72-16a8b1cc6976")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 62.23 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea0fe856-5dd9-462c-a63b-86e30f84638e")
+		(property "Reference" "R229"
+			(at 64.77 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 62.23 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0e0beb2-f232-423e-b28a-9b5aec23c6e4")
+		)
+		(pin "1"
+			(uuid "44350c0b-206e-46ad-8c44-cd2bd610567c")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "R229")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 72.39 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d554cc-bbe2-44a4-b257-8264cf29d38d")
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 88.9 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "030a8bd8-2bb5-4b2e-92a7-0a26f512f927")
+		(property "Reference" "F2"
+			(at 91.44 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2A"
+			(at 91.44 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C136382"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JDTfuse"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JFC2410-1200TS"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.077"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc50d581-cc74-4043-b03d-d16d7e84885c")
+		)
+		(pin "2"
+			(uuid "b57f818f-6f12-4637-bc4a-9443d7baab8a")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+24V")
+		(at 88.9 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0cc8f784-e1e8-4bc2-9b22-cecfc738a1bc")
+		(property "Reference" "#PWR049"
+			(at 88.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V_PORTS"
+			(at 88.9 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 88.9 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c20aea7-b243-4cef-8475-4b58887b8dde")
+		)
+		(instances
+			(project "Remote Backplane Adapter Card"
+				(path "/ab8d9c57-0225-4eba-8e69-68104344e230/45b985ff-4e60-472f-af1d-ecbd0cfa5f9b/b445686f-dba2-4a07-ae39-04efdad3cfb0"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
