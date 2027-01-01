@@ -16944,4 +16944,16 @@
 		(effects (font (size 1.27 1.27)) (justify left top))
 		(uuid "d845c282-6e42-41c5-81bb-2d719aefe11c")
 	)
+	(no_connect
+		(at 231.14 252.73)
+		(uuid "ba60fa83-472f-4802-82b9-3fdf80b0df90")
+	)
+	(no_connect
+		(at 241.3 250.19)
+		(uuid "efca116f-f67e-4f33-bc1f-512c20d6ef08")
+	)
+	(no_connect
+		(at 241.3 252.73)
+		(uuid "0bbf9e5d-a28b-4770-a2f4-f9c7e8c6192b")
+	)
 )

@@ -18912,4 +18912,32 @@
 		)
 		(uuid "617e8c28-9b13-411b-957e-396de9eed84c")
 	)
+	(no_connect
+		(at 153.67 64.77)
+		(uuid "43ab8e38-62d7-4fb8-9220-6ad92c491121")
+	)
+	(no_connect
+		(at 153.67 69.85)
+		(uuid "9ec93787-8662-435f-9717-e6a58ebe1a93")
+	)
+	(no_connect
+		(at 189.23 57.15)
+		(uuid "51a76498-5c00-4c1e-a24a-f7b30f50b733")
+	)
+	(no_connect
+		(at 189.23 72.39)
+		(uuid "e11a1eea-39d2-4b55-8be6-a5d055f600f9")
+	)
+	(no_connect
+		(at 189.23 97.79)
+		(uuid "dedd03fd-4b89-4b30-b460-8fb727fbc15d")
+	)
+	(no_connect
+		(at 189.23 100.33)
+		(uuid "5195b385-fc10-4c45-8cb9-6ad1ebbc7aa9")
+	)
+	(no_connect
+		(at 189.23 120.65)
+		(uuid "6942899c-5bf7-43f2-bd31-7ad09f5eea59")
+	)
 )
