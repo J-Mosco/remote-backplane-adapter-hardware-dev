@@ -10554,7 +10554,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 34.29 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10587,7 +10587,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 34.29 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10598,7 +10598,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "KF2EDGSR-3.5-2*2P"
 			(at 34.29 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10609,11 +10609,20 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.5863"
 			(at 34.29 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 34.29 91.44 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11822,7 +11831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3511efb0564cb1711d9237ab09d6e97b.pdf?productCode=C226989"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11866,7 +11875,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0731K6L"
+		(property "Part Number" "AC0402FR-0731K6L"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11877,7 +11886,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0012"
+		(property "cost" "0.0031"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -11888,7 +11897,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C276265"
+		(property "LCSC#" "C226989"
 			(at 119.38 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -12407,7 +12416,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12440,7 +12449,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12451,7 +12460,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12462,7 +12471,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12473,7 +12482,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 39.37 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13595,7 +13604,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 110.49 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -14831,6 +14840,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 205.74 279.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA180A2IDBVR"
+			(at 205.74 279.4 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18197,7 +18224,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18230,7 +18257,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18241,7 +18268,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18252,7 +18279,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18263,7 +18290,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 39.37 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18469,7 +18496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18502,7 +18529,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18513,7 +18540,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18524,7 +18551,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -18535,7 +18562,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 39.37 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -20250,7 +20277,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 110.49 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -20600,6 +20627,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 207.01 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA180A2IDBVR"
+			(at 207.01 217.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "275da636-243d-44b6-95da-4911524b0d4c")
 		)
@@ -20925,7 +20970,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -21292,7 +21337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21325,7 +21370,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21336,7 +21381,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21347,7 +21392,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21358,7 +21403,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -22332,7 +22377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MDD"
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
 			(at 0 0 0)
 			(hide yes)
 			(effects
